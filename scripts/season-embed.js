@@ -19,7 +19,7 @@
   var FALLBACK = {
     kickoff: "Check back soon for kickoff meeting details.",
     practices: "Practice schedule coming soon — join Spond for updates.",
-    races: "Race schedule coming soon.",
+    races: "The 2027 race schedule will be posted once the league releases it. Expect three Saturday races between late August and late September.",
     keyDates: "Key dates coming soon."
   };
 
@@ -31,9 +31,9 @@
     var k = data.kickoff;
     if (!k) { el.textContent = FALLBACK.kickoff; return; }
     el.innerHTML =
-      "<strong>" + fmt(k.date_display) + "</strong><br>" +
-      k.time + "<br>" +
-      k.location;
+      "<strong>" + fmt(k.date_display) + "</strong>" +
+      (k.time ? "<br>" + k.time : "") +
+      (k.location ? "<br>" + k.location : "");
   }
 
   function injectPractices(data, el) {
@@ -90,7 +90,7 @@
     });
 
     if (upcoming.length === 0) {
-      el.textContent = "All key dates for the season have passed. See you next year!";
+      el.textContent = "All key dates for the season have passed. See you next season!";
       return;
     }
 

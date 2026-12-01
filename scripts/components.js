@@ -37,7 +37,7 @@
     <a href="/ride-leaders.html">Ride Leaders</a>
     <a href="/rules.html">Rules</a>
     <a href="/contact.html">Contact</a>
-    <a href="/registration.html">Register for 2026</a>
+    <a href="/registration.html">Register for 2027</a>
   </div>
 </nav>`;
 
