@@ -56,7 +56,7 @@ by `content/season.json`. **No platform access required** to update it.
 | `practices.time` | e.g. `"6:00 – 8:00 AM"` |
 | `practices.location` | e.g. `"TBD — posted in Spond"` |
 | `races[]` | Array of race objects |
-| `key_dates[]` | Array of key date objects |
+| `key_dates[]` | Array of key date objects. Entries with a `date` (YYYY-MM-DD) auto-hide once passed; entries with only `date_display` (tentative dates) stay visible until you edit them |
 
 ---
 

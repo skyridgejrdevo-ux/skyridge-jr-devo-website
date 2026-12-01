@@ -1,69 +1,54 @@
 {
-  "season": "2026",
+  "season": "2027",
   "kickoff": {
-    "date": "2026-03-26",
-    "date_display": "March 26, 2026",
-    "time": "7:00 – 8:00 PM",
-    "location": "<a href=\"https://maps.app.goo.gl/WJx1xUJaeUyxytey5\" target=\"_blank\" rel=\"noopener\">Lehi Junior High Auditorium</a>",
+    "date_display": "Late March 2027 (date TBA)",
+    "time": "Evening meeting — details coming soon",
+    "location": "",
     "address": "Lehi, UT"
   },
   "practices": {
     "days": "Tuesdays & Thursdays",
-    "begin_display": "Mid-May 2026",
+    "begin_display": "Mid-May 2027 (tentative)",
     "time_may": "6:00 – 7:30 PM",
     "time_summer": "6:00 – 8:00 AM",
     "location": "TBD — posted in Spond"
   },
-  "races": [
-    {
-      "name": "Beaver Mountain",
-      "date": "2026-08-22",
-      "date_display": "August 22, 2026",
-      "day": "Saturday",
-      "location": "Beaver Mountain Ski Resort",
-      "city": "Garden City, UT",
-      "start_time": "2:30 PM",
-      "notes": "Devo start time"
-    },
-    {
-      "name": "Richfield",
-      "date": "2026-09-05",
-      "date_display": "September 5, 2026",
-      "day": "Saturday",
-      "location": "Richfield",
-      "city": "Richfield, UT",
-      "start_time": "2:30 PM",
-      "notes": "Devo start time"
-    },
-    {
-      "name": "Panguitch",
-      "date": "2026-09-26",
-      "date_display": "September 26, 2026",
-      "day": "Saturday",
-      "location": "Panguitch Lake",
-      "city": "Panguitch, UT",
-      "start_time": "2:30 PM",
-      "notes": "Devo start time"
-    }
-  ],
+  "races": [],
   "key_dates": [
     {
-      "label": "NICA Registration Opens",
-      "date": "2026-03-30",
-      "date_display": "March 30, 2026",
-      "detail": "<a href=\"/registration.html#registration-form\">Register your rider — start with our team registration form</a>"
+      "label": "Kickoff Meeting",
+      "date_display": "Late March 2027 (tentative)",
+      "detail": "Parent night, fee details, and season overview"
+    },
+    {
+      "label": "Team &amp; NICA Registration Opens",
+      "date_display": "Late March / early April 2027 (tentative)",
+      "detail": "<a href=\"/registration.html\">See how registration works</a>"
     },
     {
       "label": "Kit Fit Night",
-      "date": "2026-04-23",
-      "date_display": "April 23, 2026",
-      "detail": "3:00 – 6:00 PM MST — <a href=\"https://maps.app.goo.gl/uYuhckt1LKCKASqg9\" target=\"_blank\" rel=\"noopener\">Bike Peddler, 3600 Ashton Blvd, Lehi</a>"
+      "date_display": "Late April 2027 (tentative)",
+      "detail": "Held at Bike Peddler in Lehi"
     },
     {
       "label": "Breakfast and Bike Check",
-      "date": "2026-05-02",
-      "date_display": "May 2, 2026",
-      "detail": "8:00 – 10:00 AM MST — <a href=\"https://maps.app.goo.gl/amdfHRLGfV2Gs31B8\" target=\"_blank\" rel=\"noopener\">View Location</a>"
+      "date_display": "Early May 2027 (tentative)",
+      "detail": "Team breakfast and bike safety check"
+    },
+    {
+      "label": "Practices Begin",
+      "date_display": "Mid-May 2027 (tentative)",
+      "detail": "Tuesdays &amp; Thursdays"
+    },
+    {
+      "label": "NICA Registration Deadline",
+      "date_display": "Early June 2027 (tentative)",
+      "detail": "Late fees apply after the first week of June — exact dates confirmed at kickoff"
+    },
+    {
+      "label": "Race Season",
+      "date_display": "Late August – late September 2027 (tentative)",
+      "detail": "Three Saturday races. Official schedule posted once the league releases it."
     }
   ]
 }
