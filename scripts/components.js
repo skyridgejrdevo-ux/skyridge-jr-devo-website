@@ -72,7 +72,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2026 Skyridge Junior Devo &mdash; Lehi, Utah</span>
+    <span>&copy; <span id="footer-year">2026</span> Skyridge Junior Devo &mdash; Lehi, Utah</span>
     <span>Questions? <a href="mailto:skyridgejrdevo@gmail.com">skyridgejrdevo@gmail.com</a></span>
   </div>
 </div>`;
@@ -84,6 +84,9 @@
   // Inject footer
   var footerEl = document.getElementById('site-footer');
   if (footerEl) footerEl.innerHTML = FOOTER_HTML;
+
+  var yr = document.getElementById('footer-year');
+  if (yr) yr.textContent = new Date().getFullYear();
 
   // Highlight active nav link
   var path = window.location.pathname;
