@@ -1,6 +1,6 @@
 /**
  * season-embed.js
- * Fetches season.json from GitHub and injects dynamic content into the page.
+ * Fetches season.json (site copy first, GitHub main as fallback) and injects dynamic content into the page.
  *
  * Target elements (add these IDs to your Webflow sections):
  *   #race-schedule     — race schedule table (Home, Registration pages)
@@ -132,12 +132,18 @@
     });
   }
 
+  function load(url) {
+    return fetch(url).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    });
+  }
+
   function init() {
-    fetch(SEASON_JSON_URL)
-      .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json();
-      })
+    // Prefer the season.json deployed with this copy of the site (so previews
+    // and branch deploys show their own data); fall back to GitHub main.
+    load("/content/season.json")
+      .catch(function () { return load(SEASON_JSON_URL); })
       .then(function (data) {
         populate(data);
       })
