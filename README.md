@@ -42,7 +42,7 @@ by `content/season.json`. **No platform access required** to update it.
 
 1. Edit `content/season.json` in this repo (GitHub web UI or locally)
 2. Commit and push to `main`
-3. The live site reflects changes on the next page load — no redeploy needed
+3. Netlify redeploys in ~30 seconds; the site loads its own copy of `season.json` (GitHub `main` is only a fallback), so previews and branch deploys show their own data
 
 ### season.json Fields
 
